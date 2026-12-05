@@ -53,4 +53,7 @@ API-клиент не видит, как устроена серверная ч�
 можетт выявить ошибки бизнес-логики.
 
 В приведенном ниже примере показан фрагмент из документации API GitHub, описывающей работу с конечной точкой
-/applications/{client_id}/grants/
+/applications/{client_id}/grants/{access_token}. Источник - https://docs.github.com/en/rest/reference/apps.
+
+Отзыв разрешения у приложения
+Владельцы OAuth
