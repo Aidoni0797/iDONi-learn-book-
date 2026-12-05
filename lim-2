@@ -117,4 +117,10 @@ Accept, описывающих тип данных, который клиент 
 
 Примеры часто используемых заголовков Content-Type в REST API:
 
-application/kspn
+- application/json - указывает на тип медиаданных JSON (JavaScript Object Notation). Самый распространенный формат данных
+для REST API;
+
+- application/xml - указывает на тип медиаданных XML;
+
+- applciation/x-www-form-urlencoded - формат, в котором значения кодируются и разделяются амперсандом (&), а пары
+"ключ-значение" разделяются занком равно (=).
