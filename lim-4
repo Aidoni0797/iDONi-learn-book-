@@ -117,5 +117,12 @@ Null - отсутствие значения -
 "id_str": "1278533978970976256",
 "full_text": "1984: William Gibson published his debut novel, Neuromancer,
 It's a cyberpunk tale about Henry Case, a washed up computer hacker who's offered a chance at redemption by a mysterious
-dude named Armitage. Cyberspace, Hacking, Virtual reality. The matrix. Hacktivism. A must"
+dude named Armitage. Cyberspace, Hacking, Virtual reality. The matrix. Hacktivism. A must read. https://t.co/R9hm2LOKQi
+</full_text>
+<truncated>false</truncated>
+</root>
 }
+
+Документ XML всегд аначинается с пролога, в котором указывается версия XML и кодировка.
+
+Далее указываются элементы - основные строительные блоки XML. Элемент - это любая 
