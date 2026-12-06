@@ -63,3 +63,10 @@ JSON (JavaScript Object Notation) - основной формат обмена �
 числа, логические значения (true, false), null, массивы и вложенные объекты. Например, логическое значение:
 "walkedOnMoon": false; массив: "spacecrafts": ["Gemini 7", "Gemini 12", "Apollo 8", "Apollo 13"]; вложенный объект:
 "book". В таблице описаны разные типы данных JSON и приведены соответствующие примеры:
+
+Строки - Любое сочетание символов в двойных кавычках -
+{
+"Motto": "Hack the planet",
+"Drink": "Jolt",
+"User": "Razor"
+}
