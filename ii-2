@@ -107,4 +107,33 @@ IP - At MAC Address - Count - Len - Mac Vendor / Hostname
 192.168.195.132 - 00:0c:29:85:40:c0 - 2 - 120 - VMware - Inc
 192.168.195.254 - 00:50:56:ed:c0:7c - 1 - 60 - VMware - Inc
 
-В сети ддолжен появиться новый 
+В сети должен появиться новый IP-адрес. Увидев IP-адрес тестовой машины, можно завершить работу программы Netdiscover,
+нажав Ctrl+C.
+
+Теперь выполните команду Nmap, указав адрес уязвимой машины, чтобы узнать, какие службы и порты открыты на этом 
+виртуальном устройстве.
+
+$ nmap 192.168.195.132
+Nmap scan report for 192.168.195.132
+Host is up (0.00046s latency)
+Not shown: 999 closed ports
+PORT - STATE - SERVICE
+3000/tcp - open - ppp
+
+Nmap done: 1 IP address (1 host up) scanned in 0.14 seconds
+
+Видно, что по целевому IP-адресу открыт только порт 3000 (что соответствутет базовой установке Juice Shop). Чтобы получить
+больше информации о целевой системе, добавьте к команде флаги -sC and -sV. Первый запускает набор стандартных скриптов
+Nmap, а второй позволяет определить версии работающих служб:
+$ nmap -sC -sV 192.168.195.132
+Nmap scan report for 192.168.195.132
+Host is up (0.00047s latency)
+Not shown: 999 closed ports
+PORT STATE SERVICE VERSION
+3000/tcp open  ppp?
+| fingerprint-strings:
+| DNSStatusRequestTCP, DNSVersionBindReqTCP, Help, NCP, RPCCheck, RTSPRequest:
+| HTTP/1.1 400 Bad Request
+| Connection: close
+| GetRequest:
+Ht
